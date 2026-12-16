@@ -1,13 +1,7 @@
-# gsd-lab
-# GSD Lab
+# E-Commerce Project
 
-This repository is created for Global Software Development Lab.
+This is a sample e-commerce project designed to manage online shopping.
+It allows customers to browse products, place orders, and manage their purchases.
 
-## Purpose
-To practice Git and GitHub.
-
-## Topics
-- Git basics
-- Branching
-- Commits
-- Pull Requests
+## Project Purpose
+To practice Global Software Development using Git and GitHub.
